@@ -1,12 +1,5 @@
 # Azal Technology
-Latest charcoal-and-orange agency portfolio source.
 
-## Run locally
-1. Extract the ZIP.
-2. Open the Azal_Technology folder in VS Code.
-3. Open index.html in a browser, or launch it with the Live Server extension.
-
-No build tools, dependencies, credentials or backend are required.
 
 ## Files
 - index.html — complete website content and sections
